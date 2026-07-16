@@ -120,11 +120,11 @@ B.Tech - Computer Science & Engineering (Artificial Intelligence)
 
 Passionate about Artificial Intelligence, Machine Learning, Data Science, and Full-Stack AI Development.
 
-📧 Email: your-email@example.com
+📧 Email: aravindreddy1323@gmail.com
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+🔗 LinkedIn: www.linkedin.com/in/arvind-reddy-gosala
 
-💻 GitHub: https://github.com/yourusername
+💻 GitHub: https://github.com/Aravind1322
 
 ---
 
